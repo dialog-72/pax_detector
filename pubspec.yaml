@@ -1,7 +1,8 @@
 name: pax_detector
 description: "A simple flutter package to detect if the device is a PAX device."
 version: 1.0.0
-homepage:
+repository: https://github.com/dialog-72/pax_detector
+issue_tracker: https://github.com/dialog-72/pax_detector/issues
 
 environment:
   sdk: ^3.10.1
