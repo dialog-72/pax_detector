@@ -23,10 +23,6 @@ abstract class PaxDetectorPlatform extends PlatformInterface {
     _instance = instance;
   }
 
-  Future<String?> getPlatformVersion() {
-    throw UnimplementedError('platformVersion() has not been implemented.');
-  }
-
   Future<bool> isPaxSdkAvailable() {
     throw UnimplementedError('isPaxSdkAvailable() has not been implemented.');
   }

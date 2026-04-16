@@ -10,14 +10,6 @@ class MethodChannelPaxDetector extends PaxDetectorPlatform {
   final methodChannel = const MethodChannel('pax_detector');
 
   @override
-  Future<String?> getPlatformVersion() async {
-    final version = await methodChannel.invokeMethod<String>(
-      'getPlatformVersion',
-    );
-    return version;
-  }
-
-  @override
   Future<bool> isPaxSdkAvailable() async {
     final isPaxSdkAvailable = await methodChannel.invokeMethod<bool>(
       'isPaxSdkAvailable',
